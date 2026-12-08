@@ -11,7 +11,7 @@
 
 > 🌐 **Available in 9 languages:** [English](https://api.cabal-hunter.com/) · [Español](https://api.cabal-hunter.com/es) · [Português](https://api.cabal-hunter.com/pt) · [Français](https://api.cabal-hunter.com/fr) · [Deutsch](https://api.cabal-hunter.com/de) · [Nederlands](https://api.cabal-hunter.com/nl) · [中文](https://api.cabal-hunter.com/zh) · [日本語](https://api.cabal-hunter.com/ja) · [한국어](https://api.cabal-hunter.com/ko)
 
-> 🕸 **New: KOL networks in the Chrome extension.** Open any Solana coin on your trading terminal and see which KOL networks hold it: the KOL's main wallet and each side wallet linked to it by on-chain proof (money moved both ways, both wallets signed the same buy, or the KOL funded the wallet's first SOL), what each holds now, and their buys and sells live. Every link opens its transaction. [See how it works](https://cabal-hunter.com/chrome-extension?ref=github)
+> 🕸 **New: KOL networks in the Chrome extension.** Open any Solana coin on your trading terminal and see which KOL networks hold it: the KOL's main wallet and each side wallet linked to it by on-chain proof (money moved both ways, both wallets signed the same buy, or the KOL funded the wallet's first SOL), what each holds now, their buys and sells live, and the side wallets that were already in and out before you opened the coin. Every link opens its transaction. Every account can try the KOL plan free for 7 days, once; after that it is $49/month. [See how it works](https://cabal-hunter.com/chrome-extension?ref=github)
 
 ![Cabal-Hunter — live Solana cabal and rug analysis: interactive 3D holder map, serial-launcher deployer history, and an Exit-Liquidity Risk verdict](demo/screenshot.png)
 
