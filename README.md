@@ -1,5 +1,7 @@
 # Solana Safe Sniper — MCP Template
 
+[![Indexed on TensorBlock MCP Index](https://mcp-index.tensorblock.co/v1/servers/github-paulf280-ui-solana-safe-sniper-mcp-template-72190938/badge.svg)](https://www.tensorblock.co/mcp/servers/github-paulf280-ui-solana-safe-sniper-mcp-template-72190938)
+
 [![MCP server](https://img.shields.io/badge/MCP-server-7c3aed)](https://api.cabal-hunter.com/mcp)
 [![Solana](https://img.shields.io/badge/Solana-on--chain-14F195)](https://api.cabal-hunter.com)
 [![Live demo](https://img.shields.io/badge/%E2%96%B6%20live-holder%20map-2dd4bf)](https://api.cabal-hunter.com/demo)
